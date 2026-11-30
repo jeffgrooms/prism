@@ -119,6 +119,7 @@ nav:
   - Integrations:
       - Services Prism works with: integrations.md
       - Apple iCloud: features/ICLOUD.md
+      - Outlook calendars (ICS): features/OUTLOOK-ICS.md
       - Grocery cart: features/KROGER.md
       - Home Assistant: home-assistant.md
       - Voice and automation API: voice-api.md
